@@ -24,24 +24,37 @@ def write_html(file_path, content):
         handle.write(content)
 
 
-def serialize_animal(animal_obj):
-    """ Serializes a single animal into an HTML card (<li> element).
+def get_animal_fields(animal_obj):
+    """ Returns a list of (label, value) pairs for an animal.
     Fields that do not exist are skipped. """
     characteristics = animal_obj.get("characteristics", {})
+    taxonomy = animal_obj.get("taxonomy", {})
     locations = animal_obj.get("locations", [])
 
+    fields = []
+    if "scientific_name" in taxonomy:
+        fields.append(("Scientific name", taxonomy["scientific_name"]))
+    if "diet" in characteristics:
+        fields.append(("Diet", characteristics["diet"]))
+    if locations:
+        fields.append(("Location", " and ".join(locations)))
+    if "type" in characteristics:
+        fields.append(("Type", characteristics["type"]))
+    if "skin_type" in characteristics:
+        fields.append(("Skin type", characteristics["skin_type"]))
+    if "lifespan" in characteristics:
+        fields.append(("Lifespan", characteristics["lifespan"]))
+    return fields
+
+
+def serialize_animal(animal_obj):
+    """ Serializes a single animal into an HTML card (<li> element) """
     output = '<li class="cards__item">\n'
     if "name" in animal_obj:
         output += f'  <div class="card__title">{animal_obj["name"]}</div>\n'
     output += '  <p class="card__text">\n'
-    if "diet" in characteristics:
-        output += (f"      <strong>Diet:</strong> "
-                   f"{characteristics['diet']}<br/>\n")
-    if locations:
-        output += f"      <strong>Location:</strong> {locations[0]}<br/>\n"
-    if "type" in characteristics:
-        output += (f"      <strong>Type:</strong> "
-                   f"{characteristics['type']}<br/>\n")
+    for label, value in get_animal_fields(animal_obj):
+        output += f"      <strong>{label}:</strong> {value}<br/>\n"
     output += "  </p>\n"
     output += "</li>\n"
     return output
