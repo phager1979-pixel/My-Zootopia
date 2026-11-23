@@ -34,13 +34,17 @@ def get_animals_info(animals_data):
 
         output += '<li class="cards__item">\n'
         if "name" in animal:
-            output += f"Name: {animal['name']}<br/>\n"
+            output += f'  <div class="card__title">{animal["name"]}</div>\n'
+        output += '  <p class="card__text">\n'
         if "diet" in characteristics:
-            output += f"Diet: {characteristics['diet']}<br/>\n"
+            output += (f"      <strong>Diet:</strong> "
+                       f"{characteristics['diet']}<br/>\n")
         if locations:
-            output += f"Location: {locations[0]}<br/>\n"
+            output += f"      <strong>Location:</strong> {locations[0]}<br/>\n"
         if "type" in characteristics:
-            output += f"Type: {characteristics['type']}<br/>\n"
+            output += (f"      <strong>Type:</strong> "
+                       f"{characteristics['type']}<br/>\n")
+        output += "  </p>\n"
         output += "</li>\n"
     return output
 
