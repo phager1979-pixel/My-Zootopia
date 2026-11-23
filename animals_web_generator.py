@@ -4,6 +4,7 @@ TEMPLATE_FILE = "animals_template.html"
 DATA_FILE = "animals_data.json"
 OUTPUT_FILE = "animals.html"
 PLACEHOLDER = "__REPLACE_ANIMALS_INFO__"
+UNKNOWN_SKIN_TYPE = "Unknown"
 
 
 def load_data(file_path):
@@ -72,11 +73,49 @@ def get_animals_info(animals_data):
     return output
 
 
+def get_skin_type(animal_obj):
+    """ Returns the skin type of an animal.
+    Animals without the field are grouped as UNKNOWN_SKIN_TYPE. """
+    characteristics = animal_obj.get("characteristics", {})
+    return characteristics.get("skin_type", UNKNOWN_SKIN_TYPE)
+
+
+def get_skin_types(animals_data):
+    """ Returns all available skin types, sorted alphabetically """
+    return sorted({get_skin_type(animal) for animal in animals_data})
+
+
+def ask_for_skin_type(skin_types):
+    """ Shows the available skin types and asks the user to choose one.
+    Repeats the question until a valid skin type is entered. """
+    print("Available skin types:")
+    for skin_type in skin_types:
+        print(f"- {skin_type}")
+
+    lookup = {skin_type.lower(): skin_type for skin_type in skin_types}
+    while True:
+        choice = input("Enter a skin type: ").strip().lower()
+        if choice in lookup:
+            return lookup[choice]
+        print("Invalid skin type, please choose one from the list.")
+
+
+def filter_by_skin_type(animals_data, skin_type):
+    """ Returns only the animals with the given skin type """
+    return [animal for animal in animals_data
+            if get_skin_type(animal) == skin_type]
+
+
 def main():
     animals_data = load_data(DATA_FILE)
+    skin_type = ask_for_skin_type(get_skin_types(animals_data))
+    selected_animals = filter_by_skin_type(animals_data, skin_type)
+
     template = read_template(TEMPLATE_FILE)
-    animals_info = get_animals_info(animals_data)
+    animals_info = get_animals_info(selected_animals)
     write_html(OUTPUT_FILE, template.replace(PLACEHOLDER, animals_info))
+    print(f"Website was successfully generated to the file {OUTPUT_FILE} "
+          f"({len(selected_animals)} animals with skin type {skin_type}).")
 
 
 if __name__ == "__main__":
