@@ -62,6 +62,26 @@
           line-height: 2;
           margin-bottom: 1.25rem;
         }
+        .card__fields {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+        }
+
+        .card__field {
+          padding: 0.2rem 0;
+          border-bottom: 1px solid #ececec;
+        }
+
+        .card__field:last-child {
+          border-bottom: none;
+        }
+
+        .card__field strong {
+          display: inline-block;
+          min-width: 9rem;
+          color: #696969;
+        }
         </style>
     </head>
     <body>
@@ -69,203 +89,241 @@
         <ul class="cards">
             <li class="cards__item">
   <div class="card__title">American Foxhound</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> North-America<br/>
-      <strong>Type:</strong> Hound<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 10 to 12 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> North-America</li>
+      <li class="card__field"><strong>Type:</strong> Hound</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 10 to 12 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Arctic Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes lagopus<br/>
-      <strong>Diet:</strong> Carnivore<br/>
-      <strong>Location:</strong> Eurasia and Europe and North-America<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 7 - 10 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes lagopus</li>
+      <li class="card__field"><strong>Diet:</strong> Carnivore</li>
+      <li class="card__field"><strong>Location:</strong> Eurasia and Europe and North-America</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 7 - 10 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Cross Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes vulpes<br/>
-      <strong>Diet:</strong> Carnivore<br/>
-      <strong>Location:</strong> North-America<br/>
-      <strong>Type:</strong> mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 10 to 15 years in captivity, seven years in the wild<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes vulpes</li>
+      <li class="card__field"><strong>Diet:</strong> Carnivore</li>
+      <li class="card__field"><strong>Location:</strong> North-America</li>
+      <li class="card__field"><strong>Type:</strong> mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 10 to 15 years in captivity, seven years in the wild</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Darwin’s fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Lycalopex fulvipes<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> South-America<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> Seven years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Lycalopex fulvipes</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> South-America</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> Seven years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">English Foxhound</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Europe<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 10 to 13 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Europe</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 10 to 13 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Fennec Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes zerda<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Africa and Asia<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 10 - 14 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes zerda</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Africa and Asia</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 10 - 14 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes vulpes<br/>
-      <strong>Diet:</strong> Carnivore<br/>
-      <strong>Location:</strong> Africa and Asia and Eurasia and Europe and North-America<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 3 - 11 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes vulpes</li>
+      <li class="card__field"><strong>Diet:</strong> Carnivore</li>
+      <li class="card__field"><strong>Location:</strong> Africa and Asia and Eurasia and Europe and North-America</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 3 - 11 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Fox Snakes</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> P. vulpinus and P. ramspotti<br/>
-      <strong>Diet:</strong> Carnivore<br/>
-      <strong>Location:</strong> North-America<br/>
-      <strong>Skin type:</strong> Scales<br/>
-      <strong>Lifespan:</strong> approximately 20 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> P. vulpinus and P. ramspotti</li>
+      <li class="card__field"><strong>Diet:</strong> Carnivore</li>
+      <li class="card__field"><strong>Location:</strong> North-America</li>
+      <li class="card__field"><strong>Skin type:</strong> Scales</li>
+      <li class="card__field"><strong>Lifespan:</strong> approximately 20 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Fox Squirrel</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Sciurus niger<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Central-America and North-America<br/>
-      <strong>Type:</strong> rodent<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 6-12.6 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Sciurus niger</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Central-America and North-America</li>
+      <li class="card__field"><strong>Type:</strong> rodent</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 6-12.6 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Fox Terrier</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis Lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Europe<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 14 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis Lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Europe</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 14 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Golden-Crowned Flying Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Acerodon jubatus<br/>
-      <strong>Diet:</strong> Herbivore<br/>
-      <strong>Location:</strong> Asia<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> unknown<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Acerodon jubatus</li>
+      <li class="card__field"><strong>Diet:</strong> Herbivore</li>
+      <li class="card__field"><strong>Location:</strong> Asia</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> unknown</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Gray Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Urocyon cinereoargenteus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Central-America and North-America and South-America<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 6-12 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Urocyon cinereoargenteus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Central-America and North-America and South-America</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 6-12 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Kit Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes macrotis merriam<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Central-America and North-America<br/>
-      <strong>Type:</strong> mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> seven years in the wild. 12 years in captivity<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes macrotis merriam</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Central-America and North-America</li>
+      <li class="card__field"><strong>Type:</strong> mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> seven years in the wild. 12 years in captivity</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Marble Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes vulpes<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> North-America<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> Up to 15 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes vulpes</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> North-America</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> Up to 15 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Red Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes vulpes<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Africa and Asia and Europe and North-America and Oceania<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 2-4 years in the wild, 10-12 in captivity<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes vulpes</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Africa and Asia and Europe and North-America and Oceania</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 2-4 years in the wild, 10-12 in captivity</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Smooth Fox Terrier</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Europe<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 12 – 15 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Europe</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 12 – 15 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Tibetan Fox</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Vulpes ferrilata<br/>
-      <strong>Diet:</strong> Carnivore<br/>
-      <strong>Location:</strong> Asia<br/>
-      <strong>Type:</strong> Mammal<br/>
-      <strong>Skin type:</strong> Fur<br/>
-      <strong>Lifespan:</strong> 8-10 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Vulpes ferrilata</li>
+      <li class="card__field"><strong>Diet:</strong> Carnivore</li>
+      <li class="card__field"><strong>Location:</strong> Asia</li>
+      <li class="card__field"><strong>Type:</strong> Mammal</li>
+      <li class="card__field"><strong>Skin type:</strong> Fur</li>
+      <li class="card__field"><strong>Lifespan:</strong> 8-10 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Toy Fox Terrier</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> North-America<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 11-14 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> North-America</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 11-14 years</li>
+    </ul>
+  </div>
 </li>
 <li class="cards__item">
   <div class="card__title">Wire Fox Terrier</div>
-  <p class="card__text">
-      <strong>Scientific name:</strong> Canis lupus<br/>
-      <strong>Diet:</strong> Omnivore<br/>
-      <strong>Location:</strong> Europe<br/>
-      <strong>Skin type:</strong> Hair<br/>
-      <strong>Lifespan:</strong> 13 – 14 years<br/>
-  </p>
+  <div class="card__text">
+    <ul class="card__fields">
+      <li class="card__field"><strong>Scientific name:</strong> Canis lupus</li>
+      <li class="card__field"><strong>Diet:</strong> Omnivore</li>
+      <li class="card__field"><strong>Location:</strong> Europe</li>
+      <li class="card__field"><strong>Skin type:</strong> Hair</li>
+      <li class="card__field"><strong>Lifespan:</strong> 13 – 14 years</li>
+    </ul>
+  </div>
 </li>
 
         </ul>

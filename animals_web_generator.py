@@ -48,14 +48,18 @@ def get_animal_fields(animal_obj):
 
 
 def serialize_animal(animal_obj):
-    """ Serializes a single animal into an HTML card (<li> element) """
+    """ Serializes a single animal into an HTML card (<li> element).
+    Every field is placed in its own list item. """
     output = '<li class="cards__item">\n'
     if "name" in animal_obj:
         output += f'  <div class="card__title">{animal_obj["name"]}</div>\n'
-    output += '  <p class="card__text">\n'
+    output += '  <div class="card__text">\n'
+    output += '    <ul class="card__fields">\n'
     for label, value in get_animal_fields(animal_obj):
-        output += f"      <strong>{label}:</strong> {value}<br/>\n"
-    output += "  </p>\n"
+        output += (f'      <li class="card__field"><strong>{label}:</strong> '
+                   f'{value}</li>\n')
+    output += "    </ul>\n"
+    output += "  </div>\n"
     output += "</li>\n"
     return output
 
