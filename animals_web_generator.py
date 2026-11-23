@@ -25,22 +25,23 @@ def write_html(file_path, content):
 
 
 def get_animals_info(animals_data):
-    """ Returns name, diet, first location and type of every animal
-    as one string. Fields that do not exist are skipped. """
+    """ Returns every animal as HTML card (<li> element).
+    Fields that do not exist are skipped. """
     output = ""
     for animal in animals_data:
         characteristics = animal.get("characteristics", {})
         locations = animal.get("locations", [])
 
+        output += '<li class="cards__item">\n'
         if "name" in animal:
-            output += f"Name: {animal['name']}\n"
+            output += f"Name: {animal['name']}<br/>\n"
         if "diet" in characteristics:
-            output += f"Diet: {characteristics['diet']}\n"
+            output += f"Diet: {characteristics['diet']}<br/>\n"
         if locations:
-            output += f"Location: {locations[0]}\n"
+            output += f"Location: {locations[0]}<br/>\n"
         if "type" in characteristics:
-            output += f"Type: {characteristics['type']}\n"
-        output += "\n"
+            output += f"Type: {characteristics['type']}<br/>\n"
+        output += "</li>\n"
     return output
 
 
