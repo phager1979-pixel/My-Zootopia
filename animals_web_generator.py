@@ -24,28 +24,34 @@ def write_html(file_path, content):
         handle.write(content)
 
 
-def get_animals_info(animals_data):
-    """ Returns every animal as HTML card (<li> element).
+def serialize_animal(animal_obj):
+    """ Serializes a single animal into an HTML card (<li> element).
     Fields that do not exist are skipped. """
-    output = ""
-    for animal in animals_data:
-        characteristics = animal.get("characteristics", {})
-        locations = animal.get("locations", [])
+    characteristics = animal_obj.get("characteristics", {})
+    locations = animal_obj.get("locations", [])
 
-        output += '<li class="cards__item">\n'
-        if "name" in animal:
-            output += f'  <div class="card__title">{animal["name"]}</div>\n'
-        output += '  <p class="card__text">\n'
-        if "diet" in characteristics:
-            output += (f"      <strong>Diet:</strong> "
-                       f"{characteristics['diet']}<br/>\n")
-        if locations:
-            output += f"      <strong>Location:</strong> {locations[0]}<br/>\n"
-        if "type" in characteristics:
-            output += (f"      <strong>Type:</strong> "
-                       f"{characteristics['type']}<br/>\n")
-        output += "  </p>\n"
-        output += "</li>\n"
+    output = '<li class="cards__item">\n'
+    if "name" in animal_obj:
+        output += f'  <div class="card__title">{animal_obj["name"]}</div>\n'
+    output += '  <p class="card__text">\n'
+    if "diet" in characteristics:
+        output += (f"      <strong>Diet:</strong> "
+                   f"{characteristics['diet']}<br/>\n")
+    if locations:
+        output += f"      <strong>Location:</strong> {locations[0]}<br/>\n"
+    if "type" in characteristics:
+        output += (f"      <strong>Type:</strong> "
+                   f"{characteristics['type']}<br/>\n")
+    output += "  </p>\n"
+    output += "</li>\n"
+    return output
+
+
+def get_animals_info(animals_data):
+    """ Returns all animals as HTML cards in one string """
+    output = ""
+    for animal_obj in animals_data:
+        output += serialize_animal(animal_obj)
     return output
 
 
